@@ -69,6 +69,7 @@
         <li><strong>Android Photo Picker (<code>PickVisualMedia</code>):</strong> Lets you choose photos without granting broad storage access. MetaNym only accesses the exact images you select.</li>
         <li><strong><code>ACCESS_MEDIA_LOCATION</code>:</strong> Used solely on-device to read unredacted GPS coordinates from photos you choose so MetaNym can accurately display them and verify their removal. Coordinates are never transmitted anywhere unless <em>you</em> explicitly tap <strong>Open on Map</strong>.</li>
         <li><strong><code>WRITE_EXTERNAL_STORAGE</code> (Android 7–9 only, <code>maxSdkVersion="28"</code>):</strong> Used on older Android versions solely to save cleaned copies to <code>Pictures/MetaNym/</code>. Not requested on Android 10 or newer.</li>
+        <li><strong><code>INTERNET</code>:</strong> Used strictly for <strong>Google Play Billing</strong> and a minimal HTTP <code>HEAD</code> request to read the public UTC <code>Date</code> header so the free 5-photos/day limit resets accurately. Zero image data, zero personal data, and zero cookies are ever transmitted.</li>
       </ul>
     </section>
 
