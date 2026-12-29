@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — MetaNym</title>
+  <style>
+    :root {
+      --bg: #0b1214;
+      --surface: #131d20;
+      --border: #243338;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #2dd4bf;
+      --pill-bg: rgba(20, 184, 166, 0.14);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: radial-gradient(circle at 20% 0%, rgba(20,184,166,.16), transparent 42%), var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 36px 20px 64px;
+    }
+    .wrap { max-width: 740px; margin: 0 auto; }
+    .pill {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 5px 12px; border-radius: 999px;
+      background: var(--pill-bg); border: 1px solid rgba(45,212,191,.35);
+      color: var(--accent); font-size: 12px; font-weight: 700; letter-spacing: .04em;
+    }
+    h1 { font-size: 32px; margin: 16px 0 6px; letter-spacing: -0.02em; }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 28px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 20px; padding: 24px 26px; margin-bottom: 18px;
+    }
+    h2 { font-size: 18px; margin: 0 0 10px; color: var(--accent); }
+    p, li { margin: 0 0 10px; color: var(--text); }
+    ul { padding-left: 20px; margin: 0; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    code {
+      background: rgba(255,255,255,.06); padding: 2px 6px;
+      border-radius: 6px; font-size: 0.92em; color: #99f6e4;
+    }
+    footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 28px; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <span class="pill">100% OFFLINE · NO DATA COLLECTED</span>
+    <h1>Privacy Policy — MetaNym</h1>
+    <div class="meta">
+      Effective date: December 29, 2026 &nbsp;·&nbsp; Package: <code>com.metanym.app</code> &nbsp;·&nbsp;
+      Contact: <a href="mailto:info@ursomedia.gr">info@ursomedia.gr</a>
+    </div>
+
+    <section class="card">
+      <h2>1. Summary</h2>
+      <p><strong>MetaNym does not collect, store, transmit, or sell any personal data.</strong></p>
+      <p>All image inspection and metadata stripping happen <strong>100% locally on your device</strong>. Your photos never leave your phone and are never uploaded to any server.</p>
+    </section>
+
+    <section class="card">
+      <h2>2. Permissions Used</h2>
+      <ul>
+        <li><strong>Android Photo Picker (<code>PickVisualMedia</code>):</strong> Lets you choose photos without granting broad storage access. MetaNym only accesses the exact images you select.</li>
+        <li><strong><code>ACCESS_MEDIA_LOCATION</code>:</strong> Used solely on-device to read unredacted GPS coordinates from photos you choose so MetaNym can accurately display them and verify their removal. Coordinates are never transmitted anywhere unless <em>you</em> explicitly tap <strong>Open on Map</strong>.</li>
+        <li><strong><code>WRITE_EXTERNAL_STORAGE</code> (Android 7–9 only, <code>maxSdkVersion="28"</code>):</strong> Used on older Android versions solely to save cleaned copies to <code>Pictures/MetaNym/</code>. Not requested on Android 10 or newer.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>3. User-Initiated External Actions</h2>
+      <ul>
+        <li><strong>Open on Map:</strong> Launches your device's maps app (or OpenStreetMap in your browser) with the photo's coordinates.</li>
+        <li><strong>Look Up Device:</strong> Opens a web search for the camera model.</li>
+        <li><strong>Share Clean Image:</strong> Uses Android's standard share sheet so you choose which app receives the cleaned file.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>4. Purchases &amp; Analytics</h2>
+      <ul>
+        <li>MetaNym contains <strong>no ads</strong>, <strong>no third-party analytics</strong>, and <strong>no tracking SDKs</strong>.</li>
+        <li>Optional <strong>MetaNym Pro</strong> one-time purchases are processed entirely by <strong>Google Play Billing</strong>. MetaNym does not receive or store your payment details.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>5. Children's Privacy</h2>
+      <p>MetaNym does not knowingly collect personal information from anyone, including children under 13.</p>
+    </section>
+
+    <section class="card">
+      <h2>6. Changes &amp; Contact</h2>
+      <p>If this policy changes in a future update, the revised version will be posted at this same URL with an updated effective date. Questions? Email <a href="mailto:info@ursomedia.gr">info@ursomedia.gr</a>.</p>
+    </section>
+
+    <footer>© 2026 Urso Media · MetaNym</footer>
+  </main>
+</body>
+</html>
